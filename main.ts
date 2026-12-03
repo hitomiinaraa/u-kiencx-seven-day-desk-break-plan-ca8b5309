@@ -1,4 +1,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
+// Careful work grows from patient checking and honest revision.
 const entry = "Seven-Day Desk Breaks (5 min, no gear). Stop if anything hurts; keep moves gentle.\nDay 1, after first coffee: sit tall, roll shoulders back 8x, squeeze shoulder blades 5 sec x5, look far away 20 sec, take 3 slow breaths.\nDay 2, mid-morning: turn head left/right 5 each, tilt ear to shoulder 10 sec each side, blink slowly 10x, gaze far 20 sec.\nDay 3, before lunch: stand holding desk, march in place 1 min, calf raises 10x, gentle side bend 10 sec each side.\nDay 4, mid-afternoon: seated ankle circles 8 each way, extend leg and flex foot 10 sec each, stand and walk 1 min.\nDay 5, after lunch: feet flat, chin tucked, squeeze glutes 5 sec x5, clasp hands behind back to open chest 15 sec, sit tall 20 sec.\nDay 6, late afternoon: wrist circles 8 each way, spread fingers wide 5 sec x5, chin tuck 5 sec x4, look far 20 sec.\nDay 7, end of day: breathe in 4, hold 4, out 4, hold 4, repeat 4 rounds; shoulder rolls 6x, relaxed far gaze 20 sec.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
